@@ -12,3 +12,4 @@ Claude Code, Antigravity, Gemini 등 AI 에이전트와 함께 일하는 워크�
 #### 링크
 - Portfolio — [github.com/JaySonx0x7/Portfolio](https://github.com/JaySonx0x7/Portfolio)
 - Email — jgson0711@gmail.com
+
